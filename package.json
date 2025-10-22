@@ -1,0 +1,28 @@
+{
+  "name": "learnmate-platform",
+  "version": "1.0.0",
+  "description": "A comprehensive tutoring platform with video sessions, AI chat, and resource management",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "start": "concurrently \"cd backend && npm start\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && npm run build",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "tutoring",
+    "education",
+    "video-sessions",
+    "ai-chat",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "LearnMate Team",
+  "license": "MIT"
+}
+
